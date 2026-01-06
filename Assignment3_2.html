@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Duplicates from Array</title>
+</head>
+<body>
+
+<script>
+    let numbers = [1, 2, 3, 2, 4, 5, 3, 6, 1];
+    let uniqueArray = [];
+
+    for (let i = 0; i < numbers.length; i++) {
+        if (uniqueArray.indexOf(numbers[i]) === -1) {
+            uniqueArray.push(numbers[i]);
+        }
+    }
+
+    document.write("Array after removing duplicates: " + uniqueArray);
+</script>
+
+</body>
+</html>

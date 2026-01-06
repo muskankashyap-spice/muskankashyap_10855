@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Defining the animation steps */
+@keyframes moveBox {
+  0%   { transform: translateX(0); background: red; }
+  50%  { transform: translateX(200px); background: yellow; }
+  100% { transform: translateX(0); background: green; }
+}
+/* Applying animation to element */
+.box {
+  width: 100px;
+  height: 100px;
+  background: red;
+  animation-name: moveBox;      /* using keyframes */
+  animation-duration: 4s;       /* one cycle = 4s */
+  animation-iteration-count: infinite; /* repeats forever */
+}
+</style>
+</head>
+<body>
+  <h2>CSS Animation Example</h2>
+  <div class="box"></div>
+</body>
+</html>

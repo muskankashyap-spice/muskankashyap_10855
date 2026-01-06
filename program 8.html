@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS SELECTORS EXANPLES</title>
+        <style>
+            /*1.universal selector*/
+            *{ font-family:Arial, Helvetica, sans-serif ;}
+            /*2.Class selctor*/
+            .highlight{
+                color:blueviolet;
+                font-weight: bold;}
+             /*3.ID selector*/
+             #mainHeading {
+                color: green;
+                text-align: center;
+             }  
+             /*4.Descendant selector*/
+             div p{
+                color: purple;
+             }
+             /*5.Group selector*/
+             h2,h3{
+                background-color: lightgray;
+                background-size: auto;
+                padding: 5px;
+             }
+        </style>
+    </head>
+    <body>
+        <h1id="mainheading">WELCOME TO CSS SELECTOR</h1>
+            <h2>CLASS SELECTOR EXAMPLE</h2>
+            <pclass="highlight">THIS PARA USES A CLASS SELECTOR.</p>
+            <h3>Descendant selector example</h3>
+            <div>
+                <p> THIS paragraph is inside a div(desendant selector).</p>
+                </div>
+             <p>This paragraph is outside the div.</p>   
+    </body>
+</html>

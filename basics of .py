@@ -1,0 +1,6 @@
+a=int(input("enter you name:"))
+b=int (input("enter your college:"))
+c=int(input("enter your course:"))
+print("name=",a)
+print("college=",b)
+print("course=",c)

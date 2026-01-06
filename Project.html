@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To Do List</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .box {
+            background: white;
+            width: 300px;
+            margin: 100px auto;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 70%;
+            padding: 5px;
+        }
+
+        button {
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+
+        li {
+            list-style: none;
+            margin: 5px;
+        }
+
+        #thanks {
+            color: green;
+            font-size: 14px;
+            margin-top: 10px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>My To Do List</h2>
+        <input type="text" id="task" placeholder="Enter task">
+        <button onclick="addTask()">Add</button>
+
+        <ul id="list"></ul>
+        <p id="thanks">Thank you for adding a task 😊</p>
+    </div>
+
+    <script>
+        function addTask() {
+            var task = document.getElementById("task").value;
+            var list = document.getElementById("list");
+            var thanks = document.getElementById("thanks");
+
+            if (task === "") {
+                alert("Enter a task");
+                return;
+            }
+
+            var li = document.createElement("li");
+            li.innerHTML = task + 
+            " <button onclick='this.parentElement.remove()'>X</button>";
+
+            list.appendChild(li);
+            document.getElementById("task").value = "";
+
+            // Show thank you message
+            thanks.style.display = "block";
+
+            // Hide message after 2 seconds
+            setTimeout(function() {
+                thanks.style.display = "none";
+            }, 2000);
+        }
+    </script>
+
+</body>
+</html>
